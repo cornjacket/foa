@@ -139,6 +139,7 @@ Practice-by-practice attendance log — [attendance.md](attendance.md).
 
 ## Practices
 
+- [Wednesday 12/2 — 120 min](plans/26-12-02.md)
 - [Friday 11/20 — 120 min](plans/26-11-20.md)
 - [Friday 11/6 — 90 min](plans/26-11-06.md)
 - [Wednesday 11/4 — 120 min](plans/26-11-04.md)
