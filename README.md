@@ -137,6 +137,10 @@ We need **3 plays** in the bag — one of each type:
 
 Practice-by-practice attendance log — [attendance.md](attendance.md).
 
+## Tournaments
+
+- [Saturday 12/12](tournaments/26-12-12.md)
+
 ## Practices
 
 - [Wednesday 12/2 — 120 min](plans/26-12-02.md)
